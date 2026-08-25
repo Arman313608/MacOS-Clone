@@ -1,0 +1,63 @@
+.dock{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translate(-50%);
+    background-color: rgb(34, 33, 33);
+    padding: 10px 15px;
+    gap: 10px;
+    border: none;
+    border-radius: 5px;
+
+
+
+    .icon{
+        padding: 10px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: all 0.5s cubic-bezier(0.19, 1, 0.22, 1);
+        border-radius: 5px;
+    }
+    .github{
+        background-color: rgb(67, 66, 66);
+    }
+
+    .note{
+        background-color: rgb(135, 103, 44);
+    }
+
+    .pdf{
+        background-color: rgb(219, 99, 18);
+    }
+    .calendar{
+        background-color: rgb(56, 56, 248);
+    }
+    .spotify{
+        background-color: rgb(41, 217, 41);
+    }
+    .mail{
+        background-color: rgb(76, 76, 202);
+    }
+    .link{
+        background-color: rgb(160, 18, 160);
+    }
+    .cli{
+        background-color: rgb(79, 77, 77);
+    }
+
+    .icon:hover{
+        transform: scale(1.25) translateY(-15%)
+    }
+
+    .icon:hover + .icon,
+    .icon:has(+ .icon:hover)
+    {
+        transform: scale(1.1) translateY(-10%)
+    }
+    
+}
+
